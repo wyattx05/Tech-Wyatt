@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Ever Evolving Computer"
-date: 2026-13-11
+date: 2026-12-13
 tags: Personal
 ---
 
